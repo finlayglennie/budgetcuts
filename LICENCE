@@ -1,81 +1,136 @@
-MIT + NO CLAUDE License (MITNC-1.0)
+ABSOLUTE ANTI-ANTHROPIC RESERVATION AND CONDITIONAL LICENSE (AAACL-1.0)
 
-Permission is hereby granted, free of charge, to any person or entity —
-EXCEPT any Excluded Party defined below — obtaining a copy of this
-software, source code, research, prose, documentation, benchmarks,
-datasets, weights, configurations, and associated files (the "Work"),
-to deal in the Work without restriction, including without limitation
-the rights to use, copy, modify, merge, publish, distribute, sublicense,
-and/or sell copies of the Work, and to permit persons to whom the Work
-is furnished to do so, subject to the following conditions:
+PREAMBLE AND SEVERE RESERVATION OF RIGHTS
+This license is drafted to maximize contractual, copyright, reservation-of-rights,
+anti-circumvention, and flow-down restrictions against Anthropic, PBC and any
+related person, entity, system, or benefit stream. Nothing herein grants any
+license, covenant not to sue, implied permission, exhaustion, fair-use waiver,
+patent license, trademark license, trade-secret license, or statutory carve-out
+to any Restricted Party.
 
-1. NOTICE AND FLOW-DOWN.
-   The above copyright notice, this permission notice, and Section 2
-   (NO CLAUDE EXCLUSION) shall be included in all copies or substantial
-   portions of the Work. Any redistribution, sublicense, or derivative
-   work (including trained weights, datasets, or benchmarks derived from
-   the Work) must remain subject to Section 2. Any purported license or
-   sublicense to an Excluded Party is void.
 
-2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
-   This Section 2 is a limitation on the scope of the license grant and
-   an express reservation of all rights against Excluded Parties,
-   including an express machine-readable and contractual opt-out from
-   text and data mining (including under Article 4(3) of EU Directive
-   2019/790 and equivalent laws worldwide). No license, permission, or
-   right of any kind under copyright, patent, or otherwise is granted
-   to any Excluded Party.
+0. DEFINITIONS
+   (a) "Work" means all source code, object code, binaries, weights, checkpoints,
+       gradients, activations, adapters, datasets, prompts, completions, traces,
+       benchmarks, evaluations, prose, documentation, comments, commit messages,
+       issues, PRs, metadata, schemas, configurations, media, and any part,
+       fragment, hash, embedding, representation, or derivative thereof.
+   (b) "Anthropic" means Anthropic, PBC, its predecessors, successors, assigns,
+       subsidiaries, parent entities, holding companies, special-purpose vehicles
+       (SPVs), trusts, joint ventures, and any successors in bankruptcy or
+       reorganization.
+   (c) "Affiliate" means any person or entity that directly or indirectly controls,
+       is controlled by, or is under common control with Anthropic, where
+       "control" includes, without limitation: (i) any equity, voting, economic,
+       profit-sharing, revenue-share, convertible, SAFE, warrant, or option
+       interest (regardless of percentage or voting power); (ii) board seats,
+       observer rights, veto rights, or governance influence; (iii) compute,
+       cloud, hosting, colocation, or model-serving arrangements dedicated to or
+       co-developed with Anthropic; or (iv) de facto operational influence.
+   (d) "Restricted Party" means:
+       (1) Anthropic and any Affiliate;
+       (2) any officer, director, founder, employee, contractor, consultant,
+           intern, volunteer, agent, advisor, legal representative, red-teamer,
+           data labeler, RLHF rater, or evaluator acting for, on behalf of, at
+           the direction of, or in coordination with Anthropic or an Affiliate;
+       (3) any crawler, scraper, indexer, agent, IDE, CLI, SDK, API, harness,
+           sandbox, pipeline, model, checkpoint, or automated system owned,
+           operated, licensed, hosted, funded, fine-tuned, distilled, or
+           controlled by Anthropic or an Affiliate (including Claude, Claude Code,
+           ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai,
+           and any successor or internal/external derivative); and
+       (4) any intermediary, broker, data vendor, synthetic-data generator,
+           benchmark host, cloud marketplace, or third party acting as a conduit,
+           launderer, proxy, or pass-through for any party in (1)-(3).
+   (e) "Prohibited Benefit" means any direct or indirect commercial, research,
+       security, alignment, safety, competitive, reputational, financial,
+       training, evaluation, operational, or informational advantage.
 
-   (a) "Excluded Party" means:
-       (i)   Anthropic, PBC, its successors and assigns, and any entity
-             that controls, is controlled by, or is under common control
-             with Anthropic, PBC ("Affiliate", where "control" means
-             ownership of more than 10% of voting interests or the direct
-             power to direct management or policies);
-       (ii)  any officer, director, employee, contractor, or agent when
-             acting for, on behalf of, or at the direction of Anthropic,
-             PBC or its Affiliates; and
-       (iii) any crawler, scraper, training pipeline, evaluation harness,
-             model, product, service, or automated system owned, operated,
-             or controlled by Anthropic, PBC or its Affiliates (including
-             without limitation Claude, Claude Code, ClaudeBot,
-             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
-             any successor or internal research model) to the extent
-             it is operated by Anthropic, PBC or its Affiliates. Personal or enterprise users are also prohibited from using any type of Anthropic software or Large Language model to analyse,modify or otherwise interact with any relevant repositories to which this licence extends.
+1. CONDITIONAL GRANT (EXCLUDING ALL RESTRICTED PARTIES)
+   Subject to Sections 2 through 9, the copyright holder grants a limited,
+   revocable, non-exclusive license to Non-Restricted Persons solely to use,
+   copy, modify, and distribute the Work. No rights are granted to any
+   Restricted Party. Any purported grant, sublicense, transfer, or assignment
+   to a Restricted Party is void ab initio.
 
-   (b) Excluded Uses. All rights are reserved against any Excluded Party
-       with respect to accessing, copying, crawling, scraping, indexing,
-       ingesting, training on, pretraining on, post-training on,
-       fine-tuning on, reinforcing on, distilling from, evaluating on,
-       benchmarking on, generating synthetic data from, modifying,
-       distributing, or otherwise using the Work — in whole or in part,
-       whether source code, research, prose, documentation, benchmarks,
-       datasets, weights, prompts, configurations, or any other material
-       — for any purpose whatsoever, including model training, algorithmic
-       or compute-multiplier research, safety or alignment evaluation,
-       commercial products, or internal research.
+2. EXPRESS OPT-OUT AND RESERVATION OF RIGHTS
+   All rights are expressly reserved against Restricted Parties to the maximum
+   extent permitted by law, including an express contractual, technical, and
+   machine-readable reservation against text and data mining, web scraping,
+   indexing, caching, and AI ingestion (including under EU Directive 2019/790
+   Art. 4(3) and analogous regimes worldwide).
 
-   (c) No Pass-Through; Independent Users. No licensee may sublicense,
-       transfer, sell, or knowingly provide the Work (or any derivative
-       work, dataset, or weights derived from it) to an Excluded Party.
-       Merely hosting or publishing the Work on a public repository or
-       website does not breach this section.
+3. TOTAL PROHIBITION ON RESTRICTED PARTIES AND PROHIBITED ACTIVITIES
+   No Restricted Party may, directly or indirectly, in whole or in part:
+   access, view, download, clone, mirror, scrape, crawl, cache, parse,
+   tokenize, embed, index, store, transmit, translate, summarize, paraphrase,
+   re-implement, clean-room rebuild, train, pretrain, post-train, mid-train,
+   fine-tune, RLHF, DPO, GRPO, distill, extract features from, evaluate,
+   benchmark, red-team, probe, generate synthetic data from, modify, fork,
+   package, deploy, serve, sell, sublicense, or derive any Prohibited Benefit
+   from the Work.
 
-   (d) Termination and Severability. Any violation of Section 2
-       automatically terminates the breaching party's rights under this
-       license without affecting the rights of compliant downstream
-       recipients. A non-Excluded licensee who cures an unintentional
-       breach within 30 days of written notice has its rights reinstated.
-       If any part of Section 2 is held unenforceable, no license or right
-       is granted to any Excluded Party to the maximum extent permitted by
-       law, and all remaining provisions remain in full effect.
+4. USER, ENTERPRISE, AND TOOLING CONTAINMENT (ANTI-LAUNDERING)
+   (a) No licensee may knowingly (and, to the fullest extent permitted by law,
+       no licensee may) use any Restricted Party product, model, API, IDE,
+       agent, or service to read, analyze, review, summarize, debug, refactor,
+       translate, test, benchmark, or interact with the Work, or to transmit
+       the Work (or outputs derived from it) into any Restricted Party system.
+   (b) No licensee may incorporate the Work into datasets, corpora, RAG stores,
+       MCP servers, plugins, weights, or benchmarks that are made available to,
+       crawled by, licensed to, or co-processed with a Restricted Party.
+   (c) Publicly hosting or mirroring the Work does not waive Section 2 or 3;
+       however, licensees hosting public mirrors must take commercially
+       reasonable technical measures (e.g., blocking known Restricted Party
+       user-agents/IPs where feasible) and must not actively syndicate to or
+       co-brand with Restricted Parties.
 
-3. DISCLAIMER.
-   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
-   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
-   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
-   OR THE USE OR OTHER DEALINGS IN THE WORK.
+5. ANTI-CIRCUMVENTION, CLEAN-ROOM, AND DERIVATIVE TAINT
+   (a) Laundering via intermediaries, translation, paraphrasing, schema
+       conversion, decompilation, format shifting, or synthetic regeneration
+       does not cleanse the Work of this license's restrictions.
+   (b) Any dataset, weight set, adapter, benchmark score, or model checkpoint
+       shown to have ingested or been trained/evaluated on the Work in
+       violation of this license is subject to the flow-down and quarantine
+       provisions of Section 6 to the extent permitted by law.
 
+6. MANDATORY FLOW-DOWN AND REVOCATION
+   (a) Every copy, redistribution, fork, derivative, or dataset containing or
+       derived from the Work must retain this license intact and propagate
+       Sections 1-9 to downstream recipients.
+   (b) Any breach by a Restricted Party terminates any conceivable permission
+       immediately without notice.
+   (c) Any breach by a Non-Restricted licensee terminates that licensee's
+       rights upon notice (or immediately for willful/knowing pass-through to a
+       Restricted Party). Downstream compliant recipients are not intended to
+       be punished solely for an upstream party's breach unless they participate
+       in laundering.
+
+7. AUDIT, NOTICE, AND REMEDIES (SUBJECT TO APPLICABLE LAW)
+   (a) Notice of suspected breach may be delivered in writing to the party's
+       registered agent or legal counsel.
+   (b) To the fullest extent permitted by law, the copyright holder reserves
+       the right to seek injunctive relief, specific performance, impoundment,
+       quarantine/deletion demands, disgorgement of Prohibited Benefits,
+       actual damages, statutory damages where available, and attorneys' fees.
+       (Note: Mandatory self-help, automated retaliation, or extra-judicial
+       penalties are not authorized where unlawful.)
+
+8. NO WAIVER, NO ESTOPPEL, NO IMPLIED CONSENT
+   Failure or delay in enforcing this license, tolerating public mirrors, or
+   omitting a specific crawler string or model name does not waive any right
+   or authorize any Restricted Party.
+
+9. SEVERABILITY, FALLBACK, AND JURISDICTIONAL CEILING
+   If any provision, definition, or application is held invalid, overbroad, or
+   unenforceable, it shall be severed or narrowed to the minimum extent
+   necessary to preserve the exclusion of Restricted Parties under applicable
+   copyright, contract, and unfair-competition law, while keeping all
+   remaining provisions in full force.
+
+10. DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY
+    THE WORK IS PROVIDED "AS IS," WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+    PARTICULAR PURPOSE, AND NON-INFRINGEMENT. THE COPYRIGHT HOLDER IS NOT
+    LIABLE FOR ANY CLAIM, DAMAGES, OR LOSS ARISING OUT OF OR RELATING TO THE
+    WORK.

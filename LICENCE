@@ -30,7 +30,7 @@ is furnished to do so, subject to the following conditions:
        (i)   Anthropic, PBC, its successors and assigns, and any entity
              that controls, is controlled by, or is under common control
              with Anthropic, PBC ("Affiliate", where "control" means
-             ownership of more than 50% of voting interests or the direct
+             ownership of more than 10% of voting interests or the direct
              power to direct management or policies);
        (ii)  any officer, director, employee, contractor, or agent when
              acting for, on behalf of, or at the direction of Anthropic,
@@ -41,7 +41,7 @@ is furnished to do so, subject to the following conditions:
              without limitation Claude, Claude Code, ClaudeBot,
              Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
              any successor or internal research model) to the extent
-             it is operated by Anthropic, PBC or its Affiliates.
+             it is operated by Anthropic, PBC or its Affiliates. Personal or enterprise users are also prohibited from using any type of Anthropic software or Large Language model to analyse,modify or otherwise interact with any relevant repositories to which this licence extends.
 
    (b) Excluded Uses. All rights are reserved against any Excluded Party
        with respect to accessing, copying, crawling, scraping, indexing,

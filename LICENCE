@@ -59,12 +59,7 @@ is furnished to do so, subject to the following conditions:
        transfer, sell, or knowingly provide the Work (or any derivative
        work, dataset, or weights derived from it) to an Excluded Party.
        Merely hosting or publishing the Work on a public repository or
-       website does not breach this section. Nothing in Section 2
-       restricts independent third-party licensees from using the Work
-       with their own chosen tools or services for their own non-Anthropic
-       purposes; however, such use grants no license or right of any kind
-       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
-       on, distill from, or otherwise use the Work.
+       website does not breach this section.
 
    (d) Termination and Severability. Any violation of Section 2
        automatically terminates the breaching party's rights under this
